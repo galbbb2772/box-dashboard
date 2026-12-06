@@ -186,7 +186,7 @@ td.wrapcell{text-align:left;white-space:normal;min-width:280px;line-height:1.45}
 <section id="live" class="panel"><div class="two"><div class="card"><div class="label">BOX · Official prospective paper Forward equity (normalized=1, Oct 19)</div><div id="liveEquity" class="chart"></div></div><div class="card"><div class="label">Forward snapshot</div><div id="regimeSnapshot"></div></div></div><div class="section card"><div class="label">六条 BOX 策略 · 最新状态</div><div id="laneOverview" class="tablewrap"></div></div></section>
 <section id="oos" class="panel"><div class="two"><div class="card"><div class="label">Forward OOS Equity</div><div class="range section" id="laneButtons"></div><div id="oosEquity" class="chart"></div></div><div class="card"><div class="label">Selected lane metrics</div><div id="laneStats"></div></div></div></section>
 <section id="daily" class="panel"><div class="card"><div class="label">Forward Daily Returns · all lanes</div><div id="dailyReturnChart" class="chart"></div></div><div class="section card"><div class="label">Daily Equity / Drawdown Ledger</div><div id="dailyTable" class="tablewrap"></div></div></section>
-<section id="research" class="panel"><div class="card"><div class="label">BOX research-forward · 2026-04-01 to 2026-10-09</div><div id="researchTable" class="tablewrap"></div><div class="note section">此窗口为研究 Forward，不作为后来各层的独立 Prospective OOS。</div></div><div class="section card"><h2>BOX Research Shadow · Broad-Pullback Risk Accelerator</h2><div id="researchShadowForwardTable" class="tablewrap"><div class="empty">读取研究线 Forward 状态……</div></div></div><div class="section card" id="boxExitResearch"><h2>BOX · Exit Research V1</h2><div class="note">独立研究支线，非正式 FWD；仅展示对照组与实验组的聚合模拟结果，不展示交易规则。未取得真实新样本前不生成收益曲线。</div><div id="boxExitStatus" class="small section">等待独立观察数据</div><div id="boxExitTable" class="tablewrap section"></div><div id="boxExitChart" class="chart smallchart" hidden></div></div></section>
+<section id="research" class="panel"><div class="card"><div class="label">BOX research-forward · 2026-04-01 to 2026-10-09</div><div id="researchTable" class="tablewrap"></div><div class="note section">此窗口为研究 Forward，不作为后来各层的独立 Prospective OOS。</div></div><div class="section card"><h2>BOX Research Shadow · Broad-Pullback Risk Accelerator</h2><div id="researchShadowForwardTable" class="tablewrap"><div class="empty">读取研究线 Forward 状态……</div></div></div><div class="section card" id="boxExitReplay"><h2>BOX · 历史退出对照回放</h2><div class="note">已发生市场行情上的研究回放，非新版本正式前向验证。仅展示聚合净值，交易样本与具体规则保留在私有研究库。</div><div id="exitReplayStatus" class="small section">加载对照曲线……</div><div id="exitReplayTable" class="tablewrap section"></div><div id="exitReplayChart" class="chart"></div></div><div class="section card" id="boxExitResearch"><h2>BOX · Exit Research V1</h2><div class="note">独立研究支线，非正式 FWD；仅展示对照组与实验组的聚合模拟结果，不展示交易规则。未取得真实新样本前不生成收益曲线。</div><div id="boxExitStatus" class="small section">等待独立观察数据</div><div id="boxExitTable" class="tablewrap section"></div><div id="boxExitChart" class="chart smallchart" hidden></div></div></section>
 <section id="system" class="panel"><div class="card"><div id="systemGrid" class="statusgrid"></div><div class="note section" id="systemNote"></div></div></section>
 </div>
 
@@ -295,6 +295,25 @@ document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{
       document.querySelector('[data-tab="research"]').addEventListener("click",()=>setTimeout(draw,80));
     }
   }catch(e){status.textContent="独立研究数据暂不可用："+e.message;}
+})();
+</script>
+<script>
+(async function(){
+  const status=document.getElementById("exitReplayStatus");
+  try{
+    const r=await fetch("data/exit_retrospective.json?x="+Date.now());
+    if(!r.ok)throw Error("HTTP "+r.status);
+    const d=await r.json();
+    if(d.schema!=="BOX_EXIT_RETROSPECTIVE_PUBLIC_V1"||d.status!=="RETROSPECTIVE_REPLAY")throw Error("schema mismatch");
+    status.textContent="历史回放 · 截至 "+d.as_of+" · 不计入新前向账本";
+    const lanes=d.lanes||[];
+    const name=l=>l.id==="Control"?"原版对照":"退出研究 V1";
+    document.getElementById("exitReplayTable").innerHTML=table(lanes,[["组别",name],["累计收益",l=>num(l.return_pct)+"%"],["最大回撤",l=>num(l.max_drawdown_pct)+"%"],["已平仓",l=>l.closed_trades],["持仓",l=>l.open_positions]]);
+    const chart=document.getElementById("exitReplayChart");
+    const draw=()=>Plotly.react(chart,lanes.map(l=>({x:l.series.map(p=>p.date),y:l.series.map(p=>p.equity),name:name(l),type:"scatter",mode:"lines"})),{...common,yaxis:{...common.yaxis,title:"净值（1.0起）"}},{responsive:true,displaylogo:false});
+    if(document.getElementById("research").classList.contains("on"))draw();
+    document.querySelector('[data-tab="research"]').addEventListener("click",()=>setTimeout(draw,80));
+  }catch(e){status.textContent="回放数据暂不可用："+e.message;}
 })();
 </script>
 </body>

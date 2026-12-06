@@ -1,0 +1,501 @@
+{
+  "schema": "BOX_EXIT_RETROSPECTIVE_PUBLIC_V1",
+  "status": "RETROSPECTIVE_REPLAY",
+  "as_of": "2026-12-04",
+  "lanes": [
+    {
+      "id": "Control",
+      "series": [
+        {
+          "date": "2026-10-19",
+          "equity": 1,
+          "drawdown_pct": 0,
+          "closed_trades": 0,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-10-20",
+          "equity": 1,
+          "drawdown_pct": 0,
+          "closed_trades": 0,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-10-21",
+          "equity": 1,
+          "drawdown_pct": 0,
+          "closed_trades": 0,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-10-22",
+          "equity": 1,
+          "drawdown_pct": 0,
+          "closed_trades": 0,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-10-23",
+          "equity": 1,
+          "drawdown_pct": 0,
+          "closed_trades": 0,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-10-26",
+          "equity": 1.0000169332634063,
+          "drawdown_pct": 0,
+          "closed_trades": 0,
+          "open_positions": 1
+        },
+        {
+          "date": "2026-10-27",
+          "equity": 1.0388201258686247,
+          "drawdown_pct": 0,
+          "closed_trades": 0,
+          "open_positions": 1
+        },
+        {
+          "date": "2026-10-28",
+          "equity": 1.0566163891438312,
+          "drawdown_pct": 0,
+          "closed_trades": 0,
+          "open_positions": 1
+        },
+        {
+          "date": "2026-10-29",
+          "equity": 1.086586626632359,
+          "drawdown_pct": 0,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-10-30",
+          "equity": 1.086586626632359,
+          "drawdown_pct": 0,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-02",
+          "equity": 1.086586626632359,
+          "drawdown_pct": 0,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-03",
+          "equity": 1.086586626632359,
+          "drawdown_pct": 0,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-04",
+          "equity": 1.086586626632359,
+          "drawdown_pct": 0,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-05",
+          "equity": 1.086586626632359,
+          "drawdown_pct": 0,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-06",
+          "equity": 1.086586626632359,
+          "drawdown_pct": 0,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-09",
+          "equity": 1.086586626632359,
+          "drawdown_pct": 0,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-10",
+          "equity": 1.086586626632359,
+          "drawdown_pct": 0,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-11",
+          "equity": 1.086586626632359,
+          "drawdown_pct": 0,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-12",
+          "equity": 1.086586626632359,
+          "drawdown_pct": 0,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-13",
+          "equity": 1.086586626632359,
+          "drawdown_pct": 0,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-16",
+          "equity": 1.086586626632359,
+          "drawdown_pct": 0,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-17",
+          "equity": 1.086586626632359,
+          "drawdown_pct": 0,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-18",
+          "equity": 1.086586626632359,
+          "drawdown_pct": 0,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-19",
+          "equity": 1.086586626632359,
+          "drawdown_pct": 0,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-20",
+          "equity": 1.086586626632359,
+          "drawdown_pct": 0,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-23",
+          "equity": 1.086586626632359,
+          "drawdown_pct": 0,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-24",
+          "equity": 1.086586626632359,
+          "drawdown_pct": 0,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-25",
+          "equity": 1.086586626632359,
+          "drawdown_pct": 0,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-27",
+          "equity": 1.086586626632359,
+          "drawdown_pct": 0,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-30",
+          "equity": 1.086586626632359,
+          "drawdown_pct": 0,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-12-01",
+          "equity": 1.086586626632359,
+          "drawdown_pct": 0,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-12-02",
+          "equity": 1.077144136094425,
+          "drawdown_pct": -0.8690048548820273,
+          "closed_trades": 1,
+          "open_positions": 1
+        },
+        {
+          "date": "2026-12-03",
+          "equity": 1.0709250595752926,
+          "drawdown_pct": -1.441354667285566,
+          "closed_trades": 2,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-12-04",
+          "equity": 1.085374730780754,
+          "drawdown_pct": -0.111532373204426,
+          "closed_trades": 2,
+          "open_positions": 1
+        }
+      ],
+      "return_pct": 8.537473078075397,
+      "max_drawdown_pct": -1.441354667285566,
+      "closed_trades": 2,
+      "open_positions": 1
+    },
+    {
+      "id": "Challenger",
+      "series": [
+        {
+          "date": "2026-10-19",
+          "equity": 1,
+          "drawdown_pct": 0,
+          "closed_trades": 0,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-10-20",
+          "equity": 1,
+          "drawdown_pct": 0,
+          "closed_trades": 0,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-10-21",
+          "equity": 1,
+          "drawdown_pct": 0,
+          "closed_trades": 0,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-10-22",
+          "equity": 1,
+          "drawdown_pct": 0,
+          "closed_trades": 0,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-10-23",
+          "equity": 1,
+          "drawdown_pct": 0,
+          "closed_trades": 0,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-10-26",
+          "equity": 1.0000169332634063,
+          "drawdown_pct": 0,
+          "closed_trades": 0,
+          "open_positions": 1
+        },
+        {
+          "date": "2026-10-27",
+          "equity": 1.0388201258686247,
+          "drawdown_pct": 0,
+          "closed_trades": 0,
+          "open_positions": 1
+        },
+        {
+          "date": "2026-10-28",
+          "equity": 1.0566163891438312,
+          "drawdown_pct": 0,
+          "closed_trades": 0,
+          "open_positions": 1
+        },
+        {
+          "date": "2026-10-29",
+          "equity": 1.086337983479743,
+          "drawdown_pct": 0,
+          "closed_trades": 0,
+          "open_positions": 1
+        },
+        {
+          "date": "2026-10-30",
+          "equity": 1.1017491805428086,
+          "drawdown_pct": 0,
+          "closed_trades": 0,
+          "open_positions": 1
+        },
+        {
+          "date": "2026-11-02",
+          "equity": 1.1250494427691098,
+          "drawdown_pct": 0,
+          "closed_trades": 0,
+          "open_positions": 1
+        },
+        {
+          "date": "2026-11-03",
+          "equity": 1.1103721122328571,
+          "drawdown_pct": -1.3045942674418831,
+          "closed_trades": 0,
+          "open_positions": 1
+        },
+        {
+          "date": "2026-11-04",
+          "equity": 1.1211069512537697,
+          "drawdown_pct": -0.3504282892346833,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-05",
+          "equity": 1.1211069512537697,
+          "drawdown_pct": -0.3504282892346833,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-06",
+          "equity": 1.1211069512537697,
+          "drawdown_pct": -0.3504282892346833,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-09",
+          "equity": 1.1211069512537697,
+          "drawdown_pct": -0.3504282892346833,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-10",
+          "equity": 1.1211069512537697,
+          "drawdown_pct": -0.3504282892346833,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-11",
+          "equity": 1.1211069512537697,
+          "drawdown_pct": -0.3504282892346833,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-12",
+          "equity": 1.1211069512537697,
+          "drawdown_pct": -0.3504282892346833,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-13",
+          "equity": 1.1211069512537697,
+          "drawdown_pct": -0.3504282892346833,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-16",
+          "equity": 1.1211069512537697,
+          "drawdown_pct": -0.3504282892346833,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-17",
+          "equity": 1.1211069512537697,
+          "drawdown_pct": -0.3504282892346833,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-18",
+          "equity": 1.1211069512537697,
+          "drawdown_pct": -0.3504282892346833,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-19",
+          "equity": 1.1211069512537697,
+          "drawdown_pct": -0.3504282892346833,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-20",
+          "equity": 1.1211069512537697,
+          "drawdown_pct": -0.3504282892346833,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-23",
+          "equity": 1.1211069512537697,
+          "drawdown_pct": -0.3504282892346833,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-24",
+          "equity": 1.1211069512537697,
+          "drawdown_pct": -0.3504282892346833,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-25",
+          "equity": 1.1211069512537697,
+          "drawdown_pct": -0.3504282892346833,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-27",
+          "equity": 1.1211069512537697,
+          "drawdown_pct": -0.3504282892346833,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-11-30",
+          "equity": 1.1211069512537697,
+          "drawdown_pct": -0.3504282892346833,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-12-01",
+          "equity": 1.1211069512537697,
+          "drawdown_pct": -0.3504282892346833,
+          "closed_trades": 1,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-12-02",
+          "equity": 1.1113644774189546,
+          "drawdown_pct": -1.2163879052703774,
+          "closed_trades": 1,
+          "open_positions": 1
+        },
+        {
+          "date": "2026-12-03",
+          "equity": 1.1049478238866104,
+          "drawdown_pct": -1.7867320420178912,
+          "closed_trades": 2,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-12-04",
+          "equity": 1.1198565540648766,
+          "drawdown_pct": -0.461569821451735,
+          "closed_trades": 2,
+          "open_positions": 1
+        }
+      ],
+      "return_pct": 11.98565540648766,
+      "max_drawdown_pct": -1.7867320420178912,
+      "closed_trades": 2,
+      "open_positions": 1
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "BOX_EXIT_RESEARCH_PUBLIC_V1",
+  "status": "RESEARCH_PENDING",
+  "as_of": null,
+  "lanes": [
+    {
+      "id": "Control",
+      "series": [],
+      "return_pct": null,
+      "max_drawdown_pct": null,
+      "closed_trades": null,
+      "open_positions": null
+    },
+    {
+      "id": "Challenger",
+      "series": [],
+      "return_pct": null,
+      "max_drawdown_pct": null,
+      "closed_trades": null,
+      "open_positions": null
+    }
+  ]
+}

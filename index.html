@@ -186,7 +186,7 @@ td.wrapcell{text-align:left;white-space:normal;min-width:280px;line-height:1.45}
 <section id="live" class="panel"><div class="two"><div class="card"><div class="label">BOX · Official prospective paper Forward equity (normalized=1, Oct 19)</div><div id="liveEquity" class="chart"></div></div><div class="card"><div class="label">Forward snapshot</div><div id="regimeSnapshot"></div></div></div><div class="section card"><div class="label">六条 BOX 策略 · 最新状态</div><div id="laneOverview" class="tablewrap"></div></div></section>
 <section id="oos" class="panel"><div class="two"><div class="card"><div class="label">Forward OOS Equity</div><div class="range section" id="laneButtons"></div><div id="oosEquity" class="chart"></div></div><div class="card"><div class="label">Selected lane metrics</div><div id="laneStats"></div></div></div></section>
 <section id="daily" class="panel"><div class="card"><div class="label">Forward Daily Returns · all lanes</div><div id="dailyReturnChart" class="chart"></div></div><div class="section card"><div class="label">Daily Equity / Drawdown Ledger</div><div id="dailyTable" class="tablewrap"></div></div></section>
-<section id="research" class="panel"><div class="card"><div class="label">BOX research-forward · 2026-04-01 to 2026-10-09</div><div id="researchTable" class="tablewrap"></div><div class="note section">此窗口为研究 Forward，不作为后来各层的独立 Prospective OOS。</div></div><div class="section card"><h2>BOX Research Shadow · Broad-Pullback Risk Accelerator</h2><div id="researchShadowForwardTable" class="tablewrap"><div class="empty">读取研究线 Forward 状态……</div></div></div></section>
+<section id="research" class="panel"><div class="card"><div class="label">BOX research-forward · 2026-04-01 to 2026-10-09</div><div id="researchTable" class="tablewrap"></div><div class="note section">此窗口为研究 Forward，不作为后来各层的独立 Prospective OOS。</div></div><div class="section card"><h2>BOX Research Shadow · Broad-Pullback Risk Accelerator</h2><div id="researchShadowForwardTable" class="tablewrap"><div class="empty">读取研究线 Forward 状态……</div></div></div><div class="section card" id="boxExitResearch"><h2>BOX · Exit Research V1</h2><div class="note">独立研究支线，非正式 FWD；仅展示对照组与实验组的聚合模拟结果，不展示交易规则。未取得真实新样本前不生成收益曲线。</div><div id="boxExitStatus" class="small section">等待独立观察数据</div><div id="boxExitTable" class="tablewrap section"></div><div id="boxExitChart" class="chart smallchart" hidden></div></div></section>
 <section id="system" class="panel"><div class="card"><div id="systemGrid" class="statusgrid"></div><div class="note section" id="systemNote"></div></div></section>
 </div>
 
@@ -276,5 +276,26 @@ document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{
 <script src="assets/forward-detail.js?v=20261029-trade-monitor-v1"></script>
 <script src="assets/research-lines.js?v=20261030-broad-pullback-v1"></script>\n<script src="assets/historical-analytics.js?v=20261030-full-six-plus-broad-v1"></script>
 
+<script>
+(async function(){
+  const status=document.getElementById("boxExitStatus");
+  try {
+    const r=await fetch("data/exit_research.json?x="+Date.now());
+    if(r.status===404){status.textContent="RESEARCH_PENDING · 等待首次新样本运行";return;}
+    if(!r.ok)throw Error("HTTP "+r.status);
+    const d=await r.json();
+    if(d.schema!=="BOX_EXIT_RESEARCH_PUBLIC_V1")throw Error("schema mismatch");
+    status.textContent=(d.status||"RESEARCH_PENDING")+" · 数据截至 "+(d.as_of||"尚无新样本");
+    const lanes=d.lanes||[];
+    document.getElementById("boxExitTable").innerHTML=table(lanes,[["组别",x=>x.id==="Control"?"原版对照":"退出研究 V1"],["收益",x=>x.return_pct==null?"—":num(x.return_pct)+"%"],["最大回撤",x=>x.max_drawdown_pct==null?"—":num(x.max_drawdown_pct)+"%"],["已平仓",x=>x.closed_trades??"—"],["持仓",x=>x.open_positions??"—"]]);
+    if(lanes.some(l=>l.series?.length)){
+      const chart=document.getElementById("boxExitChart");chart.hidden=false;
+      const draw=()=>Plotly.react(chart,lanes.map(l=>({x:l.series.map(p=>p.date),y:l.series.map(p=>p.equity),name:l.id==="Control"?"原版对照":"退出研究 V1",type:"scatter",mode:"lines+markers"})),{...common,yaxis:{...common.yaxis,title:"净值（1.0起）"}},{responsive:true,displaylogo:false});
+      if(document.getElementById("research").classList.contains("on"))draw();
+      document.querySelector('[data-tab="research"]').addEventListener("click",()=>setTimeout(draw,80));
+    }
+  }catch(e){status.textContent="独立研究数据暂不可用："+e.message;}
+})();
+</script>
 </body>
 </html>

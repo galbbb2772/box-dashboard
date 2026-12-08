@@ -1,23 +1,39 @@
 {
   "schema": "BOX_EXIT_RESEARCH_PUBLIC_V1",
-  "status": "RESEARCH_PENDING",
-  "as_of": null,
+  "status": "RESEARCH_OBSERVING",
+  "as_of": "2026-12-07",
   "lanes": [
     {
       "id": "Control",
-      "series": [],
-      "return_pct": null,
-      "max_drawdown_pct": null,
-      "closed_trades": null,
-      "open_positions": null
+      "series": [
+        {
+          "date": "2026-12-07",
+          "equity": 1.0,
+          "drawdown_pct": 0.0,
+          "closed_trades": 0,
+          "open_positions": 0
+        }
+      ],
+      "return_pct": 0.0,
+      "max_drawdown_pct": 0.0,
+      "closed_trades": 0,
+      "open_positions": 0
     },
     {
       "id": "Challenger",
-      "series": [],
-      "return_pct": null,
-      "max_drawdown_pct": null,
-      "closed_trades": null,
-      "open_positions": null
+      "series": [
+        {
+          "date": "2026-12-07",
+          "equity": 1.0,
+          "drawdown_pct": 0.0,
+          "closed_trades": 0,
+          "open_positions": 0
+        }
+      ],
+      "return_pct": 0.0,
+      "max_drawdown_pct": 0.0,
+      "closed_trades": 0,
+      "open_positions": 0
     }
   ]
 }

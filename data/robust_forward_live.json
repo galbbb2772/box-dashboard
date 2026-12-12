@@ -1,10 +1,10 @@
 {
   "schema": "BOX-ROBUST-PROSPECTIVE-FORWARD-PUBLIC-V1",
-  "generated_at_utc": "2026-12-11T16:29:50.623298+00:00",
+  "generated_at_utc": "2026-12-12T15:40:58.838140+00:00",
   "official_signal_boundary": "2026-10-19",
   "earliest_official_entry": "2026-10-20",
-  "last_processed_market_date": "2026-12-10",
-  "official_daily_rows": 228,
+  "last_processed_market_date": "2026-12-11",
+  "official_daily_rows": 234,
   "official_trade_events": 32,
   "min_visible_points": 10,
   "lanes": [
@@ -497,6 +497,19 @@
         },
         {
           "date": "2026-12-10",
+          "lane_id": "FWD-01",
+          "equity": 1.0709250595752926,
+          "daily_return_pct": 0.0,
+          "drawdown_pct": -1.441354667285566,
+          "gross_exposure_pct": 0.0,
+          "net_exposure_pct": 0.0,
+          "cash_pct": 100.0,
+          "borrow_pct": 0.0,
+          "open_positions": 0,
+          "closed_trades_cum": 2
+        },
+        {
+          "date": "2026-12-11",
           "lane_id": "FWD-01",
           "equity": 1.0709250595752926,
           "daily_return_pct": 0.0,
@@ -1009,6 +1022,19 @@
           "borrow_pct": 0.0,
           "open_positions": 0,
           "closed_trades_cum": 2
+        },
+        {
+          "date": "2026-12-11",
+          "lane_id": "FWD-02",
+          "equity": 1.0709250595752926,
+          "daily_return_pct": 0.0,
+          "drawdown_pct": -1.441354667285566,
+          "gross_exposure_pct": 0.0,
+          "net_exposure_pct": 0.0,
+          "cash_pct": 100.0,
+          "borrow_pct": 0.0,
+          "open_positions": 0,
+          "closed_trades_cum": 2
         }
       ]
     },
@@ -1508,6 +1534,19 @@
           "gross_exposure_pct": 50.09095120267426,
           "net_exposure_pct": 50.09095120267426,
           "cash_pct": 49.90904879732573,
+          "borrow_pct": 0.0,
+          "open_positions": 1,
+          "closed_trades_cum": 2
+        },
+        {
+          "date": "2026-12-11",
+          "lane_id": "FWD-03",
+          "equity": 1.0847089501482838,
+          "daily_return_pct": -0.25712783555515983,
+          "drawdown_pct": -1.558885302787083,
+          "gross_exposure_pct": 49.96229032281996,
+          "net_exposure_pct": 49.96229032281996,
+          "cash_pct": 50.03770967718004,
           "borrow_pct": 0.0,
           "open_positions": 1,
           "closed_trades_cum": 2
@@ -2013,6 +2052,19 @@
           "borrow_pct": 0.0,
           "open_positions": 1,
           "closed_trades_cum": 2
+        },
+        {
+          "date": "2026-12-11",
+          "lane_id": "FWD-04",
+          "equity": 1.0847089501482838,
+          "daily_return_pct": -0.25712783555515983,
+          "drawdown_pct": -1.558885302787083,
+          "gross_exposure_pct": 49.96229032281996,
+          "net_exposure_pct": 49.96229032281996,
+          "cash_pct": 50.03770967718004,
+          "borrow_pct": 0.0,
+          "open_positions": 1,
+          "closed_trades_cum": 2
         }
       ]
     },
@@ -2515,6 +2567,19 @@
           "borrow_pct": 0.0,
           "open_positions": 1,
           "closed_trades_cum": 2
+        },
+        {
+          "date": "2026-12-11",
+          "lane_id": "FWD-05",
+          "equity": 1.0847089501482838,
+          "daily_return_pct": -0.25712783555515983,
+          "drawdown_pct": -1.558885302787083,
+          "gross_exposure_pct": 49.96229032281996,
+          "net_exposure_pct": 49.96229032281996,
+          "cash_pct": 50.03770967718004,
+          "borrow_pct": 0.0,
+          "open_positions": 1,
+          "closed_trades_cum": 2
         }
       ]
     },
@@ -3014,6 +3079,19 @@
           "gross_exposure_pct": 50.09095120267426,
           "net_exposure_pct": 50.09095120267426,
           "cash_pct": 49.90904879732573,
+          "borrow_pct": 0.0,
+          "open_positions": 1,
+          "closed_trades_cum": 2
+        },
+        {
+          "date": "2026-12-11",
+          "lane_id": "FWD-06",
+          "equity": 1.0847089501482838,
+          "daily_return_pct": -0.25712783555515983,
+          "drawdown_pct": -1.558885302787083,
+          "gross_exposure_pct": 49.96229032281996,
+          "net_exposure_pct": 49.96229032281996,
+          "cash_pct": 50.03770967718004,
           "borrow_pct": 0.0,
           "open_positions": 1,
           "closed_trades_cum": 2

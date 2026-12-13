@@ -16,9 +16,9 @@
     {
       "date": "2026-12-11",
       "variant": "RISK-NEXT-OPEN",
-      "nav": 1,
-      "drawdown": 0,
-      "exposure": 0,
+      "nav": 1.0,
+      "drawdown": 0.0,
+      "exposure": 0.0,
       "active_slots": 0,
       "planned_slots": 1,
       "closed_trades": 0
@@ -26,9 +26,9 @@
     {
       "date": "2026-12-11",
       "variant": "RISK-T6",
-      "nav": 1,
-      "drawdown": 0,
-      "exposure": 0,
+      "nav": 1.0,
+      "drawdown": 0.0,
+      "exposure": 0.0,
       "active_slots": 0,
       "planned_slots": 1,
       "closed_trades": 0

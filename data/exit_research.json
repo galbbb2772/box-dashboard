@@ -1,7 +1,7 @@
 {
   "schema": "BOX_EXIT_RESEARCH_PUBLIC_V1",
   "status": "RESEARCH_OBSERVING",
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-14",
   "lanes": [
     {
       "id": "Control",
@@ -36,6 +36,13 @@
         },
         {
           "date": "2026-12-11",
+          "equity": 1.0,
+          "drawdown_pct": 0.0,
+          "closed_trades": 0,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-12-14",
           "equity": 1.0,
           "drawdown_pct": 0.0,
           "closed_trades": 0,
@@ -80,6 +87,13 @@
         },
         {
           "date": "2026-12-11",
+          "equity": 1.0,
+          "drawdown_pct": 0.0,
+          "closed_trades": 0,
+          "open_positions": 0
+        },
+        {
+          "date": "2026-12-14",
           "equity": 1.0,
           "drawdown_pct": 0.0,
           "closed_trades": 0,

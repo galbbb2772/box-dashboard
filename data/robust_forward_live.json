@@ -1,10 +1,10 @@
 {
   "schema": "BOX-ROBUST-PROSPECTIVE-FORWARD-PUBLIC-V1",
-  "generated_at_utc": "2026-12-17T07:22:27.502148+00:00",
+  "generated_at_utc": "2026-12-18T06:42:44.441205+00:00",
   "official_signal_boundary": "2026-10-19",
   "earliest_official_entry": "2026-10-20",
-  "last_processed_market_date": "2026-12-16",
-  "official_daily_rows": 252,
+  "last_processed_market_date": "2026-12-17",
+  "official_daily_rows": 258,
   "official_trade_events": 36,
   "min_visible_points": 10,
   "lanes": [
@@ -549,6 +549,19 @@
         },
         {
           "date": "2026-12-16",
+          "lane_id": "FWD-01",
+          "equity": 1.0709250595752926,
+          "daily_return_pct": 0.0,
+          "drawdown_pct": -1.441354667285566,
+          "gross_exposure_pct": 0.0,
+          "net_exposure_pct": 0.0,
+          "cash_pct": 100.0,
+          "borrow_pct": 0.0,
+          "open_positions": 0,
+          "closed_trades_cum": 2
+        },
+        {
+          "date": "2026-12-17",
           "lane_id": "FWD-01",
           "equity": 1.0709250595752926,
           "daily_return_pct": 0.0,
@@ -1113,6 +1126,19 @@
           "borrow_pct": 0.0,
           "open_positions": 0,
           "closed_trades_cum": 2
+        },
+        {
+          "date": "2026-12-17",
+          "lane_id": "FWD-02",
+          "equity": 1.0709250595752926,
+          "daily_return_pct": 0.0,
+          "drawdown_pct": -1.441354667285566,
+          "gross_exposure_pct": 0.0,
+          "net_exposure_pct": 0.0,
+          "cash_pct": 100.0,
+          "borrow_pct": 0.0,
+          "open_positions": 0,
+          "closed_trades_cum": 2
         }
       ]
     },
@@ -1657,6 +1683,19 @@
         },
         {
           "date": "2026-12-16",
+          "lane_id": "FWD-03",
+          "equity": 1.0602156796164661,
+          "daily_return_pct": 0.0,
+          "drawdown_pct": -3.7817349007395307,
+          "gross_exposure_pct": 0.0,
+          "net_exposure_pct": 0.0,
+          "cash_pct": 100.0,
+          "borrow_pct": 0.0,
+          "open_positions": 0,
+          "closed_trades_cum": 3
+        },
+        {
+          "date": "2026-12-17",
           "lane_id": "FWD-03",
           "equity": 1.0602156796164661,
           "daily_return_pct": 0.0,
@@ -2221,6 +2260,19 @@
           "borrow_pct": 0.0,
           "open_positions": 0,
           "closed_trades_cum": 3
+        },
+        {
+          "date": "2026-12-17",
+          "lane_id": "FWD-04",
+          "equity": 1.0602156796164661,
+          "daily_return_pct": 0.0,
+          "drawdown_pct": -3.7817349007395307,
+          "gross_exposure_pct": 0.0,
+          "net_exposure_pct": 0.0,
+          "cash_pct": 100.0,
+          "borrow_pct": 0.0,
+          "open_positions": 0,
+          "closed_trades_cum": 3
         }
       ]
     },
@@ -2775,6 +2827,19 @@
           "borrow_pct": 0.0,
           "open_positions": 0,
           "closed_trades_cum": 3
+        },
+        {
+          "date": "2026-12-17",
+          "lane_id": "FWD-05",
+          "equity": 1.0602156796164661,
+          "daily_return_pct": 0.0,
+          "drawdown_pct": -3.7817349007395307,
+          "gross_exposure_pct": 0.0,
+          "net_exposure_pct": 0.0,
+          "cash_pct": 100.0,
+          "borrow_pct": 0.0,
+          "open_positions": 0,
+          "closed_trades_cum": 3
         }
       ]
     },
@@ -3319,6 +3384,19 @@
         },
         {
           "date": "2026-12-16",
+          "lane_id": "FWD-06",
+          "equity": 1.0602156796164661,
+          "daily_return_pct": 0.0,
+          "drawdown_pct": -3.7817349007395307,
+          "gross_exposure_pct": 0.0,
+          "net_exposure_pct": 0.0,
+          "cash_pct": 100.0,
+          "borrow_pct": 0.0,
+          "open_positions": 0,
+          "closed_trades_cum": 3
+        },
+        {
+          "date": "2026-12-17",
           "lane_id": "FWD-06",
           "equity": 1.0602156796164661,
           "daily_return_pct": 0.0,

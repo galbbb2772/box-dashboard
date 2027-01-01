@@ -1,11 +1,11 @@
 {
   "schema": "BOX-DASHBOARD-PUBLIC-SUMMARY-V2",
   "exporter_version": "1.2",
-  "generated_at_utc": "2026-12-31T08:00:43.826756+00:00",
-  "as_of": "2026-12-30",
+  "generated_at_utc": "2027-01-01T08:28:05.776861+00:00",
+  "as_of": "2026-12-31",
   "historical_evidence_as_of": "2026-10-05",
-  "forward_as_of": "2026-12-30",
-  "source_window": "historical strategy evidence through 2026-10-05; official Forward through 2026-12-30",
+  "forward_as_of": "2026-12-31",
+  "source_window": "historical strategy evidence through 2026-10-05; official Forward through 2026-12-31",
   "production_strategy": null,
   "counts": {
     "formalized": 10,

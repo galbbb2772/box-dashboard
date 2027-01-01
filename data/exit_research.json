@@ -1,7 +1,7 @@
 {
   "schema": "BOX_EXIT_RESEARCH_PUBLIC_V1",
   "status": "RESEARCH_OBSERVING",
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "lanes": [
     {
       "id": "Control",
@@ -124,9 +124,16 @@
           "drawdown_pct": -0.5980560691836168,
           "closed_trades": 0,
           "open_positions": 1
+        },
+        {
+          "date": "2026-12-31",
+          "equity": 0.9980999505816308,
+          "drawdown_pct": -0.19000494183691874,
+          "closed_trades": 0,
+          "open_positions": 1
         }
       ],
-      "return_pct": -0.5980560691836168,
+      "return_pct": -0.19000494183691874,
       "max_drawdown_pct": -0.5980560691836168,
       "closed_trades": 0,
       "open_positions": 1
@@ -252,9 +259,16 @@
           "drawdown_pct": -0.5980560691836168,
           "closed_trades": 0,
           "open_positions": 1
+        },
+        {
+          "date": "2026-12-31",
+          "equity": 0.9980999505816308,
+          "drawdown_pct": -0.19000494183691874,
+          "closed_trades": 0,
+          "open_positions": 1
         }
       ],
-      "return_pct": -0.5980560691836168,
+      "return_pct": -0.19000494183691874,
       "max_drawdown_pct": -0.5980560691836168,
       "closed_trades": 0,
       "open_positions": 1
